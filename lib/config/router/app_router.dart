@@ -1,8 +1,13 @@
 import 'package:go_router/go_router.dart';
+import 'package:hello_app/presentation/animated/animated_screen.dart';
+import 'package:hello_app/presentation/riverpod/riverpod_screen.dart';
 import 'package:hello_app/presentation/screen/buttons_screen.dart';
 import 'package:hello_app/presentation/screen/cards_screen.dart';
 import 'package:hello_app/presentation/screen/home/home_screen.dart';
 import 'package:hello_app/presentation/screen/progress/progress_screen.dart';
+import 'package:hello_app/presentation/snackbar/snackbar_screen.dart';
+import 'package:hello_app/presentation/theme_changer/theme_charger_screen.dart';
+import 'package:hello_app/presentation/tutorial/tutorial_screen.dart';
 
 final appRouter = GoRouter(
   initialLocation: '/',
@@ -27,5 +32,34 @@ final appRouter = GoRouter(
       name: ProgressScreen.name,
       builder: (context, state) => const ProgressScreen(),
     ),
+    GoRoute(
+      path: '/snackbar',
+      name: SnackbarScreen.name,
+      builder: (context, state) => const SnackbarScreen(),
+      ),
+
+      GoRoute(
+      path: '/animated',
+      name: AnimatedScreen.name,
+      builder: (context, state) => const AnimatedScreen(),
+      ),
+
+      GoRoute(
+      path: '/tutorial',
+      name: TutorialScreen.name,
+      builder: (context, state) => const TutorialScreen(),
+      ),
+
+      GoRoute(
+      path: '/theme-changer',
+      name: ThemeChargerScreen.name,
+      builder: (context, state) => const ThemeChargerScreen(),
+      ),
+
+      GoRoute(
+      path: '/counter-riverpood',
+      name: RiverpodScreen.name,
+      builder: (context, state) => const RiverpodScreen(),
+      ),
   ],
 );

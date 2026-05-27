@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:hello_app/presentation/tutorial/tutorial_screen.dart';
 
 class MenuItem {
   final String title;
@@ -36,7 +37,7 @@ const appMenuItems = <MenuItem>[
   MenuItem(
     title: 'Snackbars y Dialogos',
     subtitle: 'Snackbars y Dialogos en flutter',
-    url: '/snackbars',
+    url: '/snackbar',
     icon: Icons.info_outline_rounded,
   ),
   MenuItem(
@@ -46,15 +47,21 @@ const appMenuItems = <MenuItem>[
     icon: Icons.check_box_outline_blank_rounded,
   ),
   MenuItem(
+    title: 'Tutorial',
+    subtitle: 'Pantalla de tutorial en flutter',
+    url: '/tutorial',
+    icon: Icons.school_outlined,
+  ),
+  MenuItem(
     title: 'Cambiar tema',
     subtitle: 'Cambiar tema en flutter',
-    url: '/theme',
+    url: '/theme-changer',
     icon: Icons.color_lens_outlined,
   ),
   MenuItem(
     title: 'Riverpod Counter',
     subtitle: 'Counter con Riverpod en flutter',
-    url: '/counter',
+    url: '/counter-riverpood',
     icon: Icons.countertops_rounded,
   ),
 ];
